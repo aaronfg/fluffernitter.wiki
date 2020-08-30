@@ -3,7 +3,7 @@
 Hopefully the app is simple enough that you don't need much guiding on how to use it, but if so, this is where you'll find all the info.
 
 ## Table of Contents
-* [What is fluffernitter?](#what-is-fluffernitter?)
+* [What is fluffernitter?](#what-is-fluffernitter)
 * [Description](#description)
 * [FAQ](#faq)
 
