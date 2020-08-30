@@ -16,7 +16,7 @@ A Twitter -> [Nitter.net](https://nitter.net) link redirector app written in Flu
 This Android app registers itself able to handle **twitter.com**, **mobile.twitter.com**, and **t.co** links and redirects them to the approproate **nitter.net** page equivalent. 
 
 ## Android and iOS Support
-Currently the app only supports Android, but the goal is to perhaps at least support having fluffernitter be able to accept urls shared to it in ios and then do the redirecting. That's not as seamless as the Android experience, but it's better than nothing.
+Currently the app only supports Android, but the goal is to perhaps at least support having the app be able to accept urls shared to it in ios and then do the redirecting. That's not as seamless as the Android experience, but it's better than nothing.
 
 ## Example Usage
 
