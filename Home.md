@@ -5,14 +5,39 @@ Hopefully the app is simple enough that you don't need much guiding on how to us
 ## Table of Contents
 * [What is fluffernitter?](#what-is-fluffernitter)
 * [Description](#description)
+* [Android and iOS Support](#android-and-ios-support)
+* [Example Usage](#example-usage)
 * [FAQ](#faq)
 
 ## What is fluffernitter?
-A Twitter -> [Nitter.net](https://nitter.net) link redirector Android app written in Flutter
+A Twitter -> [Nitter.net](https://nitter.net) link redirector app written in Flutter. 
 
 ## Description
+This Android app registers itself able to handle **twitter.com**, **mobile.twitter.com**, and **t.co** links and redirects them to the approproate **nitter.net** page equivalent. 
 
-This Android app registers itself able to handle twitter.com. mobile.twitter.com and t.co links and redirects them to the approproate nitter.net page equivalent. 
+## Android and iOS Support
+Currently the app only supports Android, but the goal is to perhaps at least support having fluffernitter be able to accept urls shared to it in ios and then do the redirecting. That's not as seamless as the Android experience, but it's better than nothing.
+
+## Example Usage
+
+### Android
+There is not much in the app itself if you open it manually. The intended usage is to have the app be set to always open twitter urls so you will never see the app itself ever.
+
+![Android homescreen](docs/homescreen_android.png)
+
+When the app is installed, tapping on twitter links should prompt you with options of what app you want to open the url with. When presented with the choices, choose **fluffernitter** and the app will auto-redirect you to the nitter.net version of that url in your browser (if you have multiple browsers, you will have to pick which at that point as well).
+
+![Open link in fluffertnitter example](docs/open_link_01.gif)
+
+If you go back to the app after it has redirected you, the app will show a preview of the last url it redirected to.
+
+![Android homescreen](docs/homescreen_android_last_link.png)
+
+Tapping on the last link preview will open the url in your browser.
+
+![Tap on last link preview](docs/tap_last.gif)
+
+**NOTE:** This last link preview is not stored or saved between sessions. If the app is closed/quit, there will be no preview until a new url has been redirected.
 
 ## FAQ
 
