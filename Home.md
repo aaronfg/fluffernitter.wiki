@@ -31,6 +31,8 @@ When presented with the choices, choose **fluffernitter** and the app will auto-
 
 [[https://github.com/aaronfg/fluffernitter/blob/master/docs/open_link_01.gif|alt=Open link in fluffertnitter example]]
 
+**Tip:** To make things more seamless/fast, choose "**Always**" when prompted to open in fluffernitter or a browser.
+
 If you go back to the app after it has redirected you, the app will show a preview of the last url it redirected to:
 
 [[https://github.com/aaronfg/fluffernitter/blob/master/docs/homescreen_android_last_link.jpg|alt=Android Homescreen]]
