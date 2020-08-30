@@ -31,7 +31,7 @@ When the app is installed, tapping on twitter links should prompt you with optio
 
 If you go back to the app after it has redirected you, the app will show a preview of the last url it redirected to.
 
-![Android homescreen](docs/homescreen_android_last_link.png)
+[[https://github.com/aaronfg/fluffernitter/blob/master/docs/homescreen_android_last_link.jpg|alt=Android Homescreen]]
 
 Tapping on the last link preview will open the url in your browser.
 
