@@ -35,7 +35,7 @@ If you go back to the app after it has redirected you, the app will show a previ
 
 Tapping on the last link preview will open the url in your browser.
 
-![Tap on last link preview](docs/tap_last.gif)
+[[https://github.com/aaronfg/fluffernitter/blob/master/docs/tap_last.gif|alt=Tap on last link preview]]
 
 **NOTE:** This last link preview is not stored or saved between sessions. If the app is closed/quit, there will be no preview until a new url has been redirected.
 
