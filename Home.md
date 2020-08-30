@@ -23,7 +23,7 @@ Currently the app only supports Android, but the goal is to perhaps at least sup
 ### Android
 There is not much in the app itself if you open it manually. The intended usage is to have the app be set to always open twitter urls so you will never see the app itself ever.
 
-![Android homescreen](docs/homescreen_android.png)
+![Android homescreen](../docs/homescreen_android.png)
 
 When the app is installed, tapping on twitter links should prompt you with options of what app you want to open the url with. When presented with the choices, choose **fluffernitter** and the app will auto-redirect you to the nitter.net version of that url in your browser (if you have multiple browsers, you will have to pick which at that point as well).
 
