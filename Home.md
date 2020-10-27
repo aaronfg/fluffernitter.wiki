@@ -7,6 +7,7 @@ Hopefully the app is simple enough that you don't need much guiding on how to us
 * [Description](#description)
 * [Android and iOS Support](#android-and-ios-support)
 * [Example Usage](#example-usage)
+* [Changing the Nitter Instance](#changing-the-nitter-instance)
 * [FAQ](#faq)
 
 ## What is fluffernitter?
@@ -42,6 +43,24 @@ Tapping on the last link preview will open the url in your browser:
 [[https://github.com/aaronfg/fluffernitter/blob/master/docs/tap_last.gif|alt=Tap on last link preview]]
 
 **NOTE:** This last link preview is not stored or saved between sessions. If the app is closed/quit, there will be no preview until a new url has been redirected.
+
+## Changing the Nitter Instance
+
+By default, **fluffernitter** uses the [nitter.net](https://nitter.net) instance but you can change that to any instance you choose.
+
+**To change the instance you are using:**
+
+1. Tap the settings icon in the bottom right corner of the main fluffernitter screen:
+
+[[https://github.com/aaronfg/fluffernitter/blob/master/docs/homescreen_android_settings_icon.png|alt=Tap on the settings icon]]
+
+2. The settings screen has a single text field where you can enter in the url of the nitter instance you want to use:
+
+[[https://github.com/aaronfg/fluffernitter/blob/master/docs/set_nitter_instance.png|alt=Settings screen text field]]
+
+**Note:** This text field has no url validating. Whatever you type in this text field will be used as the base for the redirect urls. Type your url carefully.
+
+For a list of nitter instances, check the list of [public list of instances](https://github.com/zedeus/nitter/wiki/Instances) on nitter's Github page.
 
 ## FAQ
 
